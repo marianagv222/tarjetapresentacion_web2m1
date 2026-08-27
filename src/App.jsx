@@ -1,14 +1,12 @@
 import './App.css'
-import tarjetapresenacion
+import Tarjeta from './components/Tarjeta'
 
 function App() {
-  const [count, setCount] = useState(0)
-
+  //logica
   return (
     <>
-      
+      <Tarjeta />
     </>
   )
 }
-
 export default App
