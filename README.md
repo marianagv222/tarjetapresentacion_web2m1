@@ -1,16 +1,44 @@
-# React + Vite
+# Tarjeta de Presentación 💗
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Tarjeta de presentación digital construida con **React** y **Vite**, con una paleta de colores rosada. Muestra la foto, el nombre, el título y las habilidades de una persona en formato de tarjeta.
 
-Currently, two official plugins are available:
+## 🚀 Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+La tarjeta incluye:
+- Foto de perfil circular con borde blanco
+- Encabezado con degradado rosa-fucsia
+- Nombre, categoría y descripción
+- Etiquetas de habilidades (React, JavaScript, HTML, CSS)
+- Botón de contacto
 
-## React Compiler
+## 🛠️ Tecnologías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- CSS puro (sin frameworks)
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+## 📁 Estructura del proyecto
+
+```
+├── src/
+│   ├── assets/
+│   │   └── img/
+│   │       └── mar.jpeg
+│   ├── components/
+│   │   └── Tarjeta.jsx
+│   ├── App.css
+│   └── App.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+
+## ✒️ Autora
+
+**Cindy Mariana Gil Velez**
+Estudiante de desarrollo web
+
