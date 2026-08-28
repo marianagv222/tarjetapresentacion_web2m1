@@ -6,7 +6,7 @@ const Tarjeta = () => {
             <div className="tarjeta__header">
                 <img
                     className="tarjeta__foto"
-                    src="./assets/img/mar.jpeg"
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL-hZhy8sxhS3jmIAnwxVAWYA8m7E17Fn3A1NzV6shZQ&s=10"
                     alt="Estudiante de desarrollo web"
                 />
             </div>
