@@ -17,6 +17,137 @@
   }
 }
 
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffe4ec;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===================== */
+/* Tarjeta Docente  */
+/* ===================== */
+
+.tarjeta {
+  width: 320px;
+  background: #fff0f5;
+  border: 1px solid #f7b6cf;
+  border-radius: 16px;
+  padding: 0 0 24px;
+  box-shadow: 0 8px 20px rgba(219, 39, 119, 0.15);
+  text-align: center;
+  overflow: hidden;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.tarjeta__header {
+  position: relative;
+  background: linear-gradient(135deg, #f9a8d4, #ec4899);
+  padding: 32px 0 48px;
+  display: flex;
+  justify-content: center;
+}
+
+.tarjeta__foto {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 10px rgba(219, 39, 119, 0.25);
+  background: #fce7f3;
+}
+
+.tarjeta__badge {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  color: #db2777;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(219, 39, 119, 0.2);
+}
+
+.tarjeta__content {
+  padding: 32px 24px 0;
+}
+
+.tarjeta__categoria {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ec4899;
+  margin: 0 0 4px;
+}
+
+.tarjeta__nombre {
+  font-size: 20px;
+  font-weight: bold;
+  color: #9d174d;
+  margin: 0 0 4px;
+}
+
+.tarjeta__titulo {
+  font-size: 14px;
+  color: #db2777;
+  margin: 0 0 12px;
+}
+
+.tarjeta__descripcion {
+  font-size: 13px;
+  color: #831843;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.tarjeta__info {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tarjeta__info span {
+  background: #fce7f3;
+  color: #be185d;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid #f7b6cf;
+}
+
+.tarjeta__boton {
+  background: #ec4899;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.tarjeta__boton:hover {
+  background: #db2777;
+  transform: translateY(-2px);
+}
+
+.tarjeta__boton:focus-visible {
+  outline: 2px solid #9d174d;
+  outline-offset: 2px;
+}
+
 .hero {
   position: relative;
 
